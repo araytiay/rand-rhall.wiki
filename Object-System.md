@@ -5,8 +5,11 @@
 A place is an exclusive location that the player can interact with. When the player is in a place, they can interact with the objects in the place, but cannot interact with objects outside of the place.
 
 Examples:
+
 A room. This is obviously a place. It may contain a table and chair, which are objects. Access to another room might be provided by a door object.
+
 An area of a large room, i.e. the southeast corner of the throne room.
+
 A closet. While not a room in and of itself, it could be represented as a room so that its contents are not available to the player until it is unlocked.
 
 
